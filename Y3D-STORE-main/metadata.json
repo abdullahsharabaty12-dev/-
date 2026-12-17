@@ -1,0 +1,6 @@
+{
+  "name": "Qafilah Mobile Store",
+  "description": "Bilingual Arabic & English mobile e-commerce storefront and seller management application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

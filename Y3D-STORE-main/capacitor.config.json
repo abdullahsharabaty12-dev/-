@@ -1,0 +1,8 @@
+{
+  "appId": "com.qafilah.store",
+  "appName": "Qafilah Store",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
